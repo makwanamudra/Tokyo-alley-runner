@@ -1,0 +1,6 @@
+{
+  "name": "Yokocho Run",
+  "description": "A cozy 3D cyberpunk rainy back-alley endless runner with a spherical pause camera and a secret Neon Ramen Shop break room.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
